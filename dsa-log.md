@@ -34,7 +34,7 @@ Update the **Status**, **Date completed** and **Time (min)** columns as you solv
 
 | # | Problem | Difficulty | Java file | Status | Date completed | Time (min) | Notes |
 |---|---|---|---|---|---|---|---|
-| 1 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [P001_ContainsDuplicate.java](dsa/P001_ContainsDuplicate.java) | Todo |  |  |  |
+| 1 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [P001_ContainsDuplicate.java](dsa/P001_ContainsDuplicate.java) | Todo |19-Dec-26  |  03:43.55|  |
 | 2 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | [P002_ValidAnagram.java](dsa/P002_ValidAnagram.java) | Todo |  |  |  |
 | 3 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [P003_TwoSum.java](dsa/P003_TwoSum.java) | Todo |  |  |  |
 | 4 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | [P004_GroupAnagrams.java](dsa/P004_GroupAnagrams.java) | Todo |  |  |  |
