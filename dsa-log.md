@@ -36,7 +36,7 @@ Update the **Status**, **Date completed** and **Time (min)** columns as you solv
 |---|---|---|---|---|---|---|---|
 | 1 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [P001_ContainsDuplicate.java](dsa/P001_ContainsDuplicate.java) | Todo |19-Dec-26  |  03:43.55|  |
 | 2 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | [P002_ValidAnagram.java](dsa/P002_ValidAnagram.java) | Todo |19-Dec-26  |  |  |
-| 3 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [P003_TwoSum.java](dsa/P003_TwoSum.java) | Todo |  |  |  |
+| 3 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [P003_TwoSum.java](dsa/P003_TwoSum.java) | Todo |19-Dec-26  |06:07.30  |  |
 | 4 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | [P004_GroupAnagrams.java](dsa/P004_GroupAnagrams.java) | Todo |  |  |  |
 | 5 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | [P005_TopKFrequentElements.java](dsa/P005_TopKFrequentElements.java) | Todo |  |  |  |
 | 6 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) 🔒 | Medium | [P006_EncodeAndDecodeStrings.java](dsa/P006_EncodeAndDecodeStrings.java) | Todo |  |  |  |
