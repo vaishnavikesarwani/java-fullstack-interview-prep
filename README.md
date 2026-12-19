@@ -18,7 +18,7 @@ A structured 12-week plan for a Java developer with ~5 years of experience movin
 | 3 | Microservices | [docs/03-microservices.md](docs/03-microservices.md) |
 | 4 | Spring Security | [docs/04-spring-security.md](docs/04-spring-security.md) |
 | 5 | React JS (beginner to job-ready) | [docs/05-react-js.md](docs/05-react-js.md) |
-| 6 | DSA plan | [docs/06-dsa-plan.md](docs/06-dsa-plan.md) |
+| 6 | DSA plan + NeetCode 150 tracker | [docs/06-dsa-plan.md](docs/06-dsa-plan.md), [dsa-log.md](dsa-log.md), [dsa/](dsa/) |
 | 7 | Deploy to AWS | [docs/07-aws-deployment.md](docs/07-aws-deployment.md) |
 | 8 | AI, LLM and MCP basics | [docs/08-ai-and-mcp.md](docs/08-ai-and-mcp.md) |
 | 9 | System design and behavioral | [docs/09-system-design-and-behavioral.md](docs/09-system-design-and-behavioral.md) |

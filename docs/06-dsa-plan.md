@@ -34,4 +34,4 @@
 ## Resources
 - NeetCode 150 (https://neetcode.io/practice) is the core list.
 - Blind 75 as a shorter alternative.
-- Track progress in a `dsa-log.md` file in this repo: date, problem, pattern, difficulty, notes.
+- Track progress in [`dsa-log.md`](../dsa-log.md): all 150 NeetCode problems with status, date and time taken. Starter Java files are in [`dsa/`](../dsa/).
