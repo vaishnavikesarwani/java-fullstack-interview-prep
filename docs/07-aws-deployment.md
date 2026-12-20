@@ -4,7 +4,7 @@ Goal: run the Spring Boot backend and React frontend on AWS with CI/CD. Use the 
 
 ## Learning path
 - [ ] **Docker**: write a multi-stage `Dockerfile` for Spring Boot, use Docker Compose for local app + Postgres
-- [ ] **IAM**: users vs roles, least privilege, never use the root account
+- [x] **IAM**: users vs roles, least privilege, never use the root account _(done 2026-12-20)_
 - [ ] **Networking**: VPC, public/private subnets, security groups, Internet Gateway, NAT
 - [ ] **Compute**: EC2 (learn first), then **ECS Fargate** (recommended), and EKS for awareness
 - [ ] **Database**: RDS PostgreSQL in a private subnet
